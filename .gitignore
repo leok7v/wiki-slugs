@@ -1,0 +1,15 @@
+# Agent-only — local to my machine, not shared via the repo
+AGENTS.md
+.claude/
+
+# Build output: ignore everything in bin/ except the index artifacts we
+# track via git LFS (keys.bin + slugs.tbl) and the small PCA params they
+# pair with (pca.bin).
+bin/*
+!bin/keys.bin
+!bin/slugs.tbl
+!bin/pca.bin
+vendor/
+
+# Scratch
+tmp/
